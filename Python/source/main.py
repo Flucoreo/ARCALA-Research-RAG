@@ -84,7 +84,7 @@ async def main():
     path = "../data/"
 
     # await add_pdf_chunks_to_db(path)
-    # await add_embedding_to_db("I like chocolate")
+    # await add_embedding_to_db("I like pasta")
     # await get_similar_vectors_as_text("dessert")
     await close_db()
 
