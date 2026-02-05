@@ -17,6 +17,7 @@ from models import Embedding, Resource
 
 embeddings = HuggingFaceEmbeddings(model_name="BAAI/bge-large-en-v1.5")
 
+# using embedding model through LM studio
 # EMBEDDING_MODEL = "text-embedding-bge-large-en-v1.5"
 # EMBEDDING_BASE_URL = "http://localhost:1234/v1"
 # API_KEY = "dummy-key"
@@ -61,6 +62,7 @@ async def generate_embedding(text: str) -> list[float]:
     return result
     # model stored in .cache/hugginface/hub
 
+    # using embedding model through LM studio
     # async with httpx.AsyncClient() as client:
     #     res = await client.post(
     #         f"{EMBEDDING_BASE_URL}/embeddings",
