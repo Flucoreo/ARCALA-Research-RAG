@@ -1,0 +1,8 @@
+*env
+.env
+__pycache__
+bin/
+include/
+lib/
+share/
+node_modules/
